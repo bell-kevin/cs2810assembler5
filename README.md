@@ -1,6 +1,6 @@
 # Assembler 5
 
-![p]()
+![p](https://github.com/bell-kevin/cs2810assembler5/blob/main/Screenshot%20from%202024-04-11%2021-33-44.png)
 
 This assignment is designed to give you a first experience in Assembler programming.
 You will be using Visual Studio 2019 and Microsoft Assembler (MASM).
