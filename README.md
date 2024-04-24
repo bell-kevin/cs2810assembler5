@@ -131,6 +131,8 @@ Note that the dividend is not specified. It is always AX for 8-bit divisors and 
 
 The command window is typically 80 columns (characters) wide and 25 rows (lines) deep.
 
+h/t https://github.com/jaredanderson8/CS-2810
+
 
 == We're Using GitHub Under Protest ==
 
